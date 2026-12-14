@@ -191,6 +191,9 @@ span {
   color: white;
   padding: 1px 8px;
 }
+h1{
+  font-size: 48px;
+}
 .disc-name p {
   margin-top: 0px;
 }
